@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Добавить объявление</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Новое объявление</h1>
+
+        <form id="addForm">
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Название объявления"
+                required
+            >
+
+            <textarea
+                id="description"
+                placeholder="Описание"
+            ></textarea>
+
+            <input
+                type="number"
+                id="price"
+                placeholder="Цена"
+                min="0"
+                step="0.01"
+                required
+            >
+
+            <select id="category" required>
+                <option value="">Выберите категорию</option>
+                <option value="electronics">Электроника</option>
+                <option value="transport">Транспорт</option>
+                <option value="realty">Недвижимость</option>
+                <option value="clothes">Одежда</option>
+                <option value="home">Для дома</option>
+                <option value="other">Другое</option>
+            </select>
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Город"
+                required
+            >
+
+            <input
+                type="url"
+                id="image_url"
+                placeholder="Ссылка на изображение"
+            >
+
+            <button type="submit">Опубликовать</button>
+
+        </form>
+
+        <p>
+            <a href="index.html">Назад к объявлениям</a>
+        </p>
+
+    </div>
+
+    <script type="module" src="js/add.js"></script>
+
+</body>
+</html>

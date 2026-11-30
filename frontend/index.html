@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AvitoClone — Все объявления</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <a href="index.html" class="logo">AvitoClone</a>
+
+        <nav>
+            <a href="index.html">Все объявления</a>
+            <a href="my.html">Мои объявления</a>
+            <a href="add.html">Добавить</a>
+
+            <a href="login.html" id="loginLink">Войти</a>
+            <a href="#" id="logoutLink" hidden>Выйти</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <h1>Все объявления</h1>
+
+        <!-- Фильтры -->
+        <div class="filters">
+
+            <select id="category">
+                <option value="">Все категории</option>
+                <option value="electronics">Электроника</option>
+                <option value="transport">Транспорт</option>
+                <option value="realty">Недвижимость</option>
+                <option value="clothes">Одежда</option>
+                <option value="home">Для дома</option>
+                <option value="other">Другое</option>
+            </select>
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Город"
+            >
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Поиск объявления"
+            >
+
+            <button id="filterBtn">Найти</button>
+
+        </div>
+
+        <!-- Список объявлений -->
+        <div id="listings" class="listings"></div>
+
+    </main>
+
+    <script type="module" src="js/index.js"></script>
+
+</body>
+</html>
